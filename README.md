@@ -12,8 +12,8 @@ A hands-on performance testing project using Apache JMeter and BlazeMeter to exp
 
 ## Project Files
 - JMeter Test Plan (.jmx)
-- JTL Test Results
-- HTML Performance Report
+- CSV Test Result (Results.csv)
+- HTML Performance Report (Test Results folder)
 
 ## Objective
 To gain practical experience in performance test execution, load simulation, and performance report analysis using JMeter and BlazeMeter.
