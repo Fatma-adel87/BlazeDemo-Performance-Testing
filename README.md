@@ -1,7 +1,5 @@
 # BlazeDemo-Performance-Testing
 
-# BlazeDemo – Performance Testing
-
 ## Project Overview
 A hands-on performance testing project using Apache JMeter and BlazeMeter to explore automated test execution and performance reporting.
 
@@ -20,5 +18,3 @@ A hands-on performance testing project using Apache JMeter and BlazeMeter to exp
 ## Objective
 To gain practical experience in performance test execution, load simulation, and performance report analysis using JMeter and BlazeMeter.
 
-## Disclaimer
-This project is for educational and portfolio purposes only.
